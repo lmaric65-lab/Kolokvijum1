@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report GeneratedAt="2026-05-05T15:17:14.1422612+02:00">
+  <JobType Type="Prime">
+    <Completed>84</Completed>
+    <AverageTimeMs>8</AverageTimeMs>
+    <Failed>125</Failed>
+  </JobType>
+  <JobType Type="IO">
+    <Completed>40</Completed>
+    <AverageTimeMs>928</AverageTimeMs>
+    <Failed>228</Failed>
+  </JobType>
+</Report>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Kolokvijum1/Kolokvijum1.csproj" />
+  <Project Path="ProcessingSystem.Tests/ProcessingSystem.Tests.csproj" />
+</Solution>

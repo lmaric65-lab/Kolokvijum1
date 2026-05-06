@@ -1,0 +1,14 @@
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\bin\Debug\net8.0\Kolokvijum1.exe
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\bin\Debug\net8.0\Kolokvijum1.deps.json
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\bin\Debug\net8.0\Kolokvijum1.runtimeconfig.json
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\bin\Debug\net8.0\Kolokvijum1.dll
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\bin\Debug\net8.0\Kolokvijum1.pdb
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.AssemblyInfoInputs.cache
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.AssemblyInfo.cs
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.csproj.CoreCompileInputs.cache
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.dll
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\refint\Kolokvijum1.dll
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.pdb
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\Kolokvijum1.genruntimeconfig.cache
+C:\Users\luca\Desktop\PSUSU\klk1\OneDrive_1_5-4-2026\Kolokvijum1\Kolokvijum1\obj\Debug\net8.0\ref\Kolokvijum1.dll
